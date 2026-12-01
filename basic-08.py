@@ -1,0 +1,7 @@
+ch_data = input("請輸入國文成績: ")
+math_data = input("請輸入數學成績: ")
+eng_data = input("請輸入英文成績: ")
+print(f"國文成績: {ch_data}, 數學成績: {math_data}, 英文成績: {eng_data}")
+#print(type(ch_data), type(math_data), type(eng_data))
+sum = int(ch_data) + int(math_data) + int(eng_data)
+print(f"總分: {sum}, 平均: {sum/3:.2f}")
