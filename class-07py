@@ -1,0 +1,13 @@
+class Animal():    #父類別
+    def __init__(self,name):  #建構方法
+        self.name =name
+    def fly(self):          #一般方法
+        print(f"{self.name} fly!")
+
+class Bird(Animal): #子類別繼承
+    def mymethod(self):
+        print("Hell Wold")
+
+p = Bird("parrot")
+p.fly()
+p.mymethod()
